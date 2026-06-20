@@ -220,3 +220,6 @@ Abaixo seguem os principais recursos utilizados:
 * Programação Assíncrona
 * Responsividade
 * Arquitetura Front-End baseada em dados JSON
+
+## Arquivo JSON
+JSON -> JavaScript Object Notation
