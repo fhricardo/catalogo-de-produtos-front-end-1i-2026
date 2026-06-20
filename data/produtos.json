@@ -4,7 +4,7 @@
         "nome": "Notebook Dell Inspiron",
         "marca": "Dell",
         "descricao": "Notebook Dell ideal para trabalho e estudos diários.",
-        "preco": 3599.90,
+        "preco": 3599.9,
         "imagem": "notebook-dell-inspiron.avif"
     },
     {
@@ -12,391 +12,391 @@
         "nome": "Smartphone Samsung Galaxy S23",
         "marca": "Samsung",
         "descricao": "Smartphone com tela AMOLED e excelente conjunto de câmeras.",
-        "preco": 4299.00,
-        "imagem": "smartphone-samsung-galaxy-s23.webp"
+        "preco": 4299.0,
+        "imagem": "smartphone-samsung-galaxy-s23.jpg"
     },
     {
         "id": 3,
         "nome": "iPhone 15 Pro",
         "marca": "Apple",
         "descricao": "Processador A17 Pro e acabamento em titânio.",
-        "preco": 7999.00,
-        "imagem": "iphone-15-pro.webp"
+        "preco": 7999.0,
+        "imagem": "iphone-15-pro.jpg"
     },
     {
         "id": 4,
         "nome": "Monitor Gamer 27'",
         "marca": "LG",
         "descricao": "Monitor UltraGear com taxa de atualização de 144Hz.",
-        "preco": 1299.90,
-        "imagem": "monitor-gamer-27.webp"
+        "preco": 1299.9,
+        "imagem": "monitor-gamer-27.jpg"
     },
     {
         "id": 5,
         "nome": "Teclado Mecânico RGB",
         "marca": "HyperX",
         "descricao": "Teclado mecânico Switch Red com iluminação customizável.",
-        "preco": 450.00,
-        "imagem": "teclado-mecanico-rgb.webp"
+        "preco": 450.0,
+        "imagem": "teclado-mecanico-rgb.jpg"
     },
     {
         "id": 6,
         "nome": "Mouse Sem Fio Logitech",
         "marca": "Logitech",
         "descricao": "Mouse ergonômico com alta precisão e bateria duradoura.",
-        "preco": 299.90,
-        "imagem": "mouse-sem-fio-logitech.webp"
+        "preco": 299.9,
+        "imagem": "mouse-sem-fio-logitech.jpg"
     },
     {
         "id": 7,
         "nome": "Fone de Ouvido Bluetooth WH-1000XM4",
         "marca": "Sony",
         "descricao": "Fone Over-Ear com cancelamento de ruído ativo líder de mercado.",
-        "preco": 1699.00,
-        "imagem": "fone-de-ouvido-bluetooth-wh-1000xm4.webp"
+        "preco": 1699.0,
+        "imagem": "fone-de-ouvido-bluetooth-wh-1000xm4.jpg"
     },
     {
         "id": 8,
         "nome": "Smart TV 4K 55'",
         "marca": "Samsung",
         "descricao": "Smart TV Crystal UHD com comando de voz e design slim.",
-        "preco": 2699.00,
-        "imagem": "smart-tv-4k-55.webp"
+        "preco": 2699.0,
+        "imagem": "smart-tv-4k-55.jpg"
     },
     {
         "id": 9,
         "nome": "Console PlayStation 5",
         "marca": "Sony",
         "descricao": "Console de última geração com SSD de altíssima velocidade.",
-        "preco": 3999.00,
-        "imagem": "console-playstation-5.webp"
+        "preco": 3999.0,
+        "imagem": "console-playstation-5.jpg"
     },
     {
         "id": 10,
         "nome": "Nintendo Switch OLED",
         "marca": "Nintendo",
         "descricao": "Console portátil com tela OLED de 7 polegadas cores vivas.",
-        "preco": 2200.00,
-        "imagem": "nintendo-switch-oled.webp"
+        "preco": 2200.0,
+        "imagem": "nintendo-switch-oled.jpg"
     },
     {
         "id": 11,
         "nome": "Smartwatch Series 9",
         "marca": "Apple",
         "descricao": "Relógio inteligente com monitoramento de saúde avançado.",
-        "preco": 3499.00,
-        "imagem": "smartwatch-series-9.webp"
+        "preco": 3499.0,
+        "imagem": "smartwatch-series-9.jpg"
     },
     {
         "id": 12,
         "nome": "Caixa de Som Bluetooth Flip 6",
         "marca": "JBL",
         "descricao": "Caixa de som portátil à prova d'água com som potente.",
-        "preco": 649.90,
-        "imagem": "caixa-de-som-bluetooth-flip-6.webp"
+        "preco": 649.9,
+        "imagem": "caixa-de-som-bluetooth-flip-6.jpg"
     },
     {
         "id": 13,
         "nome": "Roteador Wi-Fi 6 Mesh",
         "marca": "TP-Link",
         "descricao": "Sistema de roteadores para cobertura total da casa sem pontos cegos.",
-        "preco": 580.00,
-        "imagem": "roteador-wi-fi-6-mesh.webp"
+        "preco": 580.0,
+        "imagem": "roteador-wi-fi-6-mesh.jpg"
     },
     {
         "id": 14,
         "nome": "Kindle Paperwhite",
         "marca": "Amazon",
         "descricao": "E-reader com tela de 6.8 polegadas e temperatura de luz ajustável.",
-        "preco": 799.00,
-        "imagem": "kindle-paperwhite.webp"
+        "preco": 799.0,
+        "imagem": "kindle-paperwhite.jpg"
     },
     {
         "id": 15,
         "nome": "Placa de Vídeo RTX 4060",
         "marca": "ASUS",
         "descricao": "Placa de vídeo potente para jogos com Ray Tracing ativo.",
-        "preco": 2199.00,
-        "imagem": "placa-de-video-rtx-4060.webp"
+        "preco": 2199.0,
+        "imagem": "placa-de-video-rtx-4060.jpg"
     },
     {
         "id": 16,
         "nome": "Processador Core i7-13700K",
         "marca": "Intel",
         "descricao": "Processador de alta performance para desktops gamers e edição.",
-        "preco": 2450.00,
-        "imagem": "processador-core-i7-13700k.webp"
+        "preco": 2450.0,
+        "imagem": "processador-core-i7-13700k.jpg"
     },
     {
         "id": 17,
         "nome": "SSD M.2 NVMe 1TB",
         "marca": "Kingston",
         "descricao": "Armazenamento ultra rápido com velocidades de leitura de até 3500MB/s.",
-        "preco": 420.00,
-        "imagem": "ssd-m2-nvme-1tb.webp"
+        "preco": 420.0,
+        "imagem": "ssd-m2-nvme-1tb.jpg"
     },
     {
         "id": 18,
         "nome": "Memória RAM DDR4 16GB",
         "marca": "Corsair",
         "descricao": "Módulo de memória de alta performance com dissipador de calor.",
-        "preco": 350.00,
-        "imagem": "memoria-ram-ddr4-16gb.webp"
+        "preco": 350.0,
+        "imagem": "memoria-ram-ddr4-16gb.jpg"
     },
     {
         "id": 19,
         "nome": "Cadeira Gamer Profissional",
         "marca": "DT3sports",
         "descricao": "Cadeira ergonômica com regulagem de altura e inclinação.",
-        "preco": 1199.00,
-        "imagem": "cadeira-gamer-profissional.webp"
+        "preco": 1199.0,
+        "imagem": "cadeira-gamer-profissional.jpg"
     },
     {
         "id": 20,
         "nome": "Webcam Full HD 1080p",
         "marca": "Logitech",
         "descricao": "Webcam ideal para streaming, reuniões e videochamadas nítidas.",
-        "preco": 380.00,
-        "imagem": "webcam-full-hd-1080p.webp"
+        "preco": 380.0,
+        "imagem": "webcam-full-hd-1080p.jpg"
     },
     {
         "id": 21,
         "nome": "Microfone Condensador USB",
         "marca": "Razer",
         "descricao": "Microfone digital compacto perfeito para podcasts e transmissões.",
-        "preco": 499.00,
-        "imagem": "microfone-condensador-usb.webp"
+        "preco": 499.0,
+        "imagem": "microfone-condensador-usb.jpg"
     },
     {
         "id": 22,
         "nome": "Ar Condicionado Split 12000 BTUs",
         "marca": "LG",
         "descricao": "Ar condicionado Dual Inverter com economia de energia.",
-        "preco": 2499.00,
-        "imagem": "ar-condicionado-split-12000-btus.webp"
+        "preco": 2499.0,
+        "imagem": "ar-condicionado-split-12000-btus.jpg"
     },
     {
         "id": 23,
         "nome": "Geladeira Frost Free 400L",
         "marca": "Brastemp",
         "descricao": "Geladeira duplex com painel eletrônico e prateleiras adaptáveis.",
-        "preco": 3899.00,
-        "imagem": "geladeira-frost-free-400l.webp"
+        "preco": 3899.0,
+        "imagem": "geladeira-frost-free-400l.jpg"
     },
     {
         "id": 24,
         "nome": "Micro-ondas 30L Embutir",
         "marca": "Electrolux",
         "descricao": "Micro-ondas moderno com funções pré-programadas de receitas.",
-        "preco": 899.00,
-        "imagem": "micro-ondas-30l-embutir.webp"
+        "preco": 899.0,
+        "imagem": "micro-ondas-30l-embutir.jpg"
     },
     {
         "id": 25,
         "nome": "Fritadeira Elétrica Airfryer",
         "marca": "Philips Walita",
         "descricao": "Fritadeira sem óleo com tecnologia de circulação rápida de ar.",
-        "preco": 599.90,
-        "imagem": "fritadeira-eletrica-airfryer.webp"
+        "preco": 599.9,
+        "imagem": "fritadeira-eletrica-airfryer.jpg"
     },
     {
         "id": 26,
         "nome": "Cafeteira de Cápsula",
         "marca": "Nespresso",
         "descricao": "Cafeteira expresso compacta para cafés cremosos e rápidos.",
-        "preco": 450.00,
-        "imagem": "cafeteira-de-capsula.webp"
+        "preco": 450.0,
+        "imagem": "cafeteira-de-capsula.jpg"
     },
     {
         "id": 27,
         "nome": "Liquidificador Turbo 1200W",
         "marca": "Mondial",
         "descricao": "Liquidificador potente com copo super resistente de 3 litros.",
-        "preco": 189.90,
-        "imagem": "liquidificador-turbo-1200w.webp"
+        "preco": 189.9,
+        "imagem": "liquidificador-turbo-1200w.jpg"
     },
     {
         "id": 28,
         "nome": "Aspirador de Pó Robô",
         "marca": "Xiaomi",
         "descricao": "Robô aspirador inteligente que varre, aspira e passa pano sozinho.",
-        "preco": 1599.00,
-        "imagem": "aspirador-de-po-robo.webp"
+        "preco": 1599.0,
+        "imagem": "aspirador-de-po-robo.jpg"
     },
     {
         "id": 29,
         "nome": "Projetor Portátil Full HD",
         "marca": "Anker",
         "descricao": "Projetor compacto com Android TV embutido e ótimo brilho.",
-        "preco": 2899.00,
-        "imagem": "projetor-portatil-full-hd.webp"
+        "preco": 2899.0,
+        "imagem": "projetor-portatil-full-hd.jpg"
     },
     {
         "id": 30,
         "nome": "Carregador Portátil Power Bank 20000mAh",
         "marca": "Anker",
         "descricao": "Bateria externa de alta capacidade com carregamento rápido.",
-        "preco": 249.00,
-        "imagem": "carregador-portatil-power-bank-20000mah.webp"
+        "preco": 249.0,
+        "imagem": "carregador-portatil-power-bank-20000mah.jpg"
     },
     {
         "id": 31,
         "nome": "Mesa Digitalizadora",
         "marca": "Wacom",
         "descricao": "Mesa digitalizadora perfeita para desenho e edição gráfica.",
-        "preco": 399.00,
-        "imagem": "mesa-digitalizadora.webp"
+        "preco": 399.0,
+        "imagem": "mesa-digitalizadora.jpg"
     },
     {
         "id": 32,
         "nome": "Impressora Multifuncional EcoTank",
         "marca": "Epson",
         "descricao": "Impressora jato de tinta com tanque recarregável de alto rendimento.",
-        "preco": 1150.00,
-        "imagem": "impressora-multifuncional-ecotank.webp"
+        "preco": 1150.0,
+        "imagem": "impressora-multifuncional-ecotank.jpg"
     },
     {
         "id": 33,
         "nome": "HD Externo Portátil 2TB",
         "marca": "Seagate",
         "descricao": "Armazenamento extra portátil para backup de arquivos e fotos.",
-        "preco": 480.00,
-        "imagem": "hd-externo-portatil-2tb.webp"
+        "preco": 480.0,
+        "imagem": "hd-externo-portatil-2tb.jpg"
     },
     {
         "id": 34,
         "nome": "Câmera DSLR EOS Rebel",
         "marca": "Canon",
         "descricao": "Câmera fotográfica profissional para iniciantes e entusiastas.",
-        "preco": 3299.00,
-        "imagem": "camera-dslr-eos-rebel.webp"
+        "preco": 3299.0,
+        "imagem": "camera-dslr-eos-rebel.jpg"
     },
     {
         "id": 35,
         "nome": "Estabilizador de Smartphone (Gimbal)",
         "marca": "DJI",
         "descricao": "Estabilizador de 3 eixos para vídeos profissionais com o celular.",
-        "preco": 899.00,
-        "imagem": "estabilizador-de-smartphone-gimbal.webp"
+        "preco": 899.0,
+        "imagem": "estabilizador-de-smartphone-gimbal.jpg"
     },
     {
         "id": 36,
         "nome": "Drone Quadcopter Mini",
         "marca": "DJI",
         "descricao": "Drone leve e compacto com câmera 4K para imagens aéreas incríveis.",
-        "preco": 4599.00,
-        "imagem": "drone-quadcopter-mini.webp"
+        "preco": 4599.0,
+        "imagem": "drone-quadcopter-mini.jpg"
     },
     {
         "id": 37,
         "nome": "Caixa de Som Inteligente Echo Dot 5",
         "marca": "Amazon",
         "descricao": "Smart speaker com integração Alexa e melhor qualidade de som.",
-        "preco": 429.00,
-        "imagem": "caixa-de-som-inteligente-echo-dot-5.webp"
+        "preco": 429.0,
+        "imagem": "caixa-de-som-inteligente-echo-dot-5.jpg"
     },
     {
         "id": 38,
         "nome": "Lâmpada Inteligente Wi-Fi RGB",
         "marca": "Positivo",
         "descricao": "Lâmpada LED inteligente controlada por aplicativo ou comando de voz.",
-        "preco": 79.90,
-        "imagem": "lampada-inteligente-wi-fi-rgb.webp"
+        "preco": 79.9,
+        "imagem": "lampada-inteligente-wi-fi-rgb.jpg"
     },
     {
         "id": 39,
         "nome": "Fechadura Digital de Embutir",
         "marca": "Intelbras",
         "descricao": "Fechadura eletrônica com abertura por senha e tag de proximidade.",
-        "preco": 649.00,
-        "imagem": "fechadura-digital-de-embutir.webp"
+        "preco": 649.0,
+        "imagem": "fechadura-digital-de-embutir.jpg"
     },
     {
         "id": 40,
         "nome": "Tablet Galaxy Tab S9",
         "marca": "Samsung",
         "descricao": "Tablet de alta performance com caneta S Pen inclusa.",
-        "preco": 3999.00,
-        "imagem": "tablet-galaxy-tab-s9.webp"
+        "preco": 3999.0,
+        "imagem": "tablet-galaxy-tab-s9.jpg"
     },
     {
         "id": 41,
         "nome": "Notebook MacBook Air M2",
         "marca": "Apple",
         "descricao": "Notebook ultrafino com processador M2 e bateria que dura o dia todo.",
-        "preco": 8499.00,
-        "imagem": "notebook-macbook-air-m2.webp"
+        "preco": 8499.0,
+        "imagem": "notebook-macbook-air-m2.jpg"
     },
     {
         "id": 42,
         "nome": "Hub USB-C 7 em 1",
         "marca": "Baseus",
         "descricao": "Adaptador multi-portas com entradas HDMI, USB, SD e USB-C PD.",
-        "preco": 199.00,
-        "imagem": "hub-usb-c-7-em-1.webp"
+        "preco": 199.0,
+        "imagem": "hub-usb-c-7-em-1.jpg"
     },
     {
         "id": 43,
         "nome": "Suporte Articulado para Monitor",
         "marca": "ELG",
         "descricao": "Suporte com pistão a gás para melhor ergonomia no setup.",
-        "preco": 249.90,
-        "imagem": "suporte-articulado-para-monitor.webp"
+        "preco": 249.9,
+        "imagem": "suporte-articulado-para-monitor.jpg"
     },
     {
         "id": 44,
         "nome": "Barbeador Elétrico À Prova D'água",
         "marca": "Philips",
         "descricao": "Barbeador com cabeças flutuantes para um barbear suave e rente.",
-        "preco": 320.00,
-        "imagem": "barbeador-eletrico-a-prova-dagua.webp"
+        "preco": 320.0,
+        "imagem": "barbeador-eletrico-a-prova-dagua.jpg"
     },
     {
         "id": 45,
         "nome": "Balança Digital de Bioimpedância",
         "marca": "Xiaomi",
         "descricao": "Balança inteligente que mede gordura corporal, massa muscular e mais.",
-        "preco": 180.00,
-        "imagem": "balanca-digital-de-bioimpedancia.webp"
+        "preco": 180.0,
+        "imagem": "balanca-digital-de-bioimpedancia.jpg"
     },
     {
         "id": 46,
         "nome": "Smart TV Box 4K",
         "marca": "Roku",
         "descricao": "Dispositivo de streaming rápido que transforma qualquer TV em Smart.",
-        "preco": 299.00,
-        "imagem": "smart-tv-box-4k.webp"
+        "preco": 299.0,
+        "imagem": "smart-tv-box-4k.jpg"
     },
     {
         "id": 47,
         "nome": "Soundbar para TV 120W",
         "marca": "JBL",
         "descricao": "Barra de som potente para melhorar a experiência de áudio do seu cinema em casa.",
-        "preco": 999.00,
-        "imagem": "soundbar-para-tv-120w.webp"
+        "preco": 999.0,
+        "imagem": "soundbar-para-tv-120w.jpg"
     },
     {
         "id": 48,
         "nome": "Mousepad Gamer Extra Grande",
         "marca": "Redragon",
         "descricao": "Mousepad speed de 90x40cm com bordas costuradas.",
-        "preco": 89.90,
-        "imagem": "mousepad-gamer-extra-grande.webp"
+        "preco": 89.9,
+        "imagem": "mousepad-gamer-extra-grande.jpg"
     },
     {
         "id": 49,
         "nome": "Placa-Mãe B550M AMD",
         "marca": "Gigabyte",
         "descricao": "Placa-mãe robusta pronta para processadores AMD Ryzen.",
-        "preco": 749.00,
-        "imagem": "placa-mae-b550m-amd.webp"
+        "preco": 749.0,
+        "imagem": "placa-mae-b550m-amd.jpg"
     },
     {
         "id": 50,
         "nome": "Fonte de Alimentação 650W 80 Plus",
         "marca": "Corsair",
         "descricao": "Fonte confiável com certificação de eficiência energética e PFC ativo.",
-        "preco": 459.90,
-        "imagem": "fonte-de-alimentacao-650w-80-plus.webp"
+        "preco": 459.9,
+        "imagem": "fonte-de-alimentacao-650w-80-plus.jpg"
     }
 ]
