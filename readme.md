@@ -223,3 +223,6 @@ Abaixo seguem os principais recursos utilizados:
 
 ## Arquivo JSON
 JSON -> JavaScript Object Notation
+
+## Link da Aula
+Entre na aula [clicando aqui](https://teams.microsoft.com/meet/282114056983617?p=o3fPYQ44NpDSqeGuCt)
