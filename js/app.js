@@ -61,7 +61,9 @@ function renderizarPagina() {
         produtosContainer.innerHTML += `
         <div class="card">
             <a href="detalhe.html?id=${produto.id}">
-                <img src="produtos/${produto.imagem}" alt="${produto.nome}">
+                <div class="foto">
+                    <img src="produtos/${produto.imagem}" alt="${produto.nome}">
+                </div>
                 <div class="card-content">
                     <h3>${produto.nome}</h3>
                     <p>${produto.marca}</p>
