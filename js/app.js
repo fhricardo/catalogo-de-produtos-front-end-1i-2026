@@ -40,7 +40,7 @@ function aplicarFiltros() {
 function ordenarProdutos() {
     const criterio = Ordenar.value
     switch (criterio) {
-        case 'nome': produtosFiltrados.sort((a, b) => a.nome.localCompare(b.nome))
+        case 'nome': produtosFiltrados.sort((a, b) => a.nome.localeCompare(b.nome))
             break
         case 'menor': produtosFiltrados.sort((a, b) => a.preco - b.preco)
             break
