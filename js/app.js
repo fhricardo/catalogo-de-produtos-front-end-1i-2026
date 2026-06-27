@@ -24,7 +24,7 @@ function preencherMarcas() {
     ]
     marcas.sort()
     marcas.forEach(marca => {
-        Marca.innerHTML += `<option value=${marca}>${marca}</option>`
+        Marca.innerHTML += `<option value="${marca}">${marca}</option>`
     })
 }
 function aplicarFiltros() {
