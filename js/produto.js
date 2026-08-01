@@ -30,7 +30,6 @@ function mostraProduto(produto) {
                 <div class="preco">
                     R$ ${produto.preco.toFixed(2)}
                 </div>
-
             </div>
         </section>
     `
